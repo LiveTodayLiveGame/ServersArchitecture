@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option csharp_namespace = "AuthPackets";
+
+message AuthRequest
+{
+    int32 ClientNonce = 1;
+    int64 ClientTime = 2;
+    string ClientVersion = 3;
+}

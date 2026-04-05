@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+
+# Rider / Visual Studio
+.vs/
+.idea/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Clients
+Clients/

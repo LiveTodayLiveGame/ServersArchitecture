@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Clients/" />
+  <Folder Name="/Clients/AfterfallSurvivalOnlineClient/">
+    <Project Path="Clients/AfterfallSurvivalOnlineClient/NetworkClient.csproj" />
+  </Folder>
+  <Folder Name="/Servers/">
+    <Project Path="Servers/AuthServer/AuthServer.csproj" />
+    <Project Path="Servers/SharedServers/SharedServers.csproj" />
+  </Folder>
+  <Project Path="Shared/Shared.csproj" />
+</Solution>
